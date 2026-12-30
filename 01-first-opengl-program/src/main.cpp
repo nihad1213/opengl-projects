@@ -1,6 +1,31 @@
-#include <GL/glut.h>
+#include <GL/freeglut.h>
+#include <stdio.h>
+
+static void RenderSceneCB() {
+    glClear(GL_COLOR_BUFFER_BIT);
+    glutSwapBuffers();
+}
 
 int main(int argc, char** argv) {
     glutInit(&argc, argv);
-    
+    glutInitDisplayMode(GLUT_DOUBLE | GLUT_RGBA);
+
+    int width = 800;
+    int height = 600;
+    glutInitWindowSize(width, height);
+
+    int x = 200;
+    int y = 100;
+    glutInitWindowPosition(x, y);
+
+    int win = glutCreateWindow("first program");
+    printf("window id: ", win);
+
+    GLclampf Red = 0.0f, Green = 0.0f, Blue = 0.0f, Alpha = 0.0f;
+    glClearColor(Red, Green, Blue, Alpha);
+
+    glutDisplayFunc(RenderSceneCB);
+    glutMainLoop();
+
+    return 0;
 }
