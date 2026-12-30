@@ -19,7 +19,7 @@ int main(int argc, char** argv) {
     glutInitWindowPosition(x, y);
 
     int win = glutCreateWindow("first program");
-    printf("window id: ", win);
+    printf("window id: %d", win);
 
     GLclampf Red = 0.0f, Green = 0.0f, Blue = 0.0f, Alpha = 0.0f;
     glClearColor(Red, Green, Blue, Alpha);
