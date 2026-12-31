@@ -1,6 +1,6 @@
 CXX = g++
 CXXFLAGS = -Wall -Wextra -std=c++17 -Iinclude
-LDFLAGS = -lglut -lGL -lGLU
+LDFLAGS = -lGLEW -lglut -lGL -lGLU
 
 TARGET = app
 
